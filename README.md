@@ -60,6 +60,10 @@ Good to know:
 - Exit codes follow the `cmp`/`grep` convention: 0 success/valid, 1 invalid signature or refusal to overwrite, 2 usage or any other error.
 - Without `-s`, `verify.sh` requires a `.botansigh` filename and verifies the file it names with that suffix stripped.
 
+## Python example
+
+`verify.py` demonstrates standalone signature verification using the `python3-botan` bindings (no `pass` or `gpg` needed). Make sure to adjust paths.
+
 ## License
 
 CC0, see `LICENSE`.
